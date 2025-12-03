@@ -1,0 +1,440 @@
+html{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+img{
+    height: 150px;
+    width:200px;
+    /* border: 2px solid red; */
+}
+
+body{
+    background-color: blue;
+    /* border: 2xp solid red; */
+   
+}
+
+.headtwo{
+    /* border: 2px solid red; */
+    /* background-color: brown; */
+    width: 100%;  
+    display: flex;
+    flex-direction:column;
+}
+
+/* matokeo section */
+.matokeo{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+border: 2px solid pink;
+width:100%;
+background-color: aqua;
+height: 20px;
+z-index: 2;
+
+}
+.level{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 20px;
+}
+.level :nth-child(2){
+    font-weight: 900;
+    color: red;
+}
+
+.points{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; 
+}
+.speedtab{
+    /* border: 2px solid red; */
+   display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 24px;
+}
+
+.matokeo .setting{
+    margin-right: 10px;
+    cursor: pointer;
+    height: 20px;
+    width: 30px;
+}
+
+/* display styles  */
+
+.display{
+    border: 2px solid green;
+    width: 100%;
+    background-color: rgba(199, 186, 157, 0.808);
+    position: relative;
+    
+}
+
+
+.snake{
+    position: absolute; 
+   
+}
+
+.chakula{
+    height: 10px;
+    width: 10px;
+    background-color: black;
+    position:absolute;
+  
+   
+}
+
+.nyoka{
+    height: 10px;
+    width: 10px;
+/* kubaili kichwa cha nyoka kila muda kinapo move  */
+    background-color: rgb(28, 5, 163);
+    position: absolute;
+    
+}
+.nyoka1{
+    height: 10px;
+    width: 10px;
+    border-radius: 3px;
+    background-color: rgb(163, 42, 5);
+    position: absolute;
+ 
+    
+}
+.simama{
+    /* border: 2px solid blue; */
+    height: auto;
+    width: 60%;
+    position: absolute;
+    left:20%;
+    top:15%;
+    display:flex;
+    flex-direction: column;
+    background-color: rgba(110, 19, 19, 0);
+    align-items: center;
+    border-radius: 30px;
+    visibility: hidden;
+    
+}
+.simama p{
+text-align: center;
+}
+.gamekwisha{
+    /* border: 2px solid rgb(11, 97, 51); */
+    height: auto;
+    width: 50%; 
+    position: absolute;
+    left: 22%;
+    top:10%;
+    display:flex;
+    flex-direction: column;
+    color: brown;
+    font-weight: 800;
+    /* background-color: rgba(235, 223, 223, 0.123); */
+    align-items: center;
+    row-gap: 0px;
+    /* border-radius: 30px; */
+    visibility: hidden; 
+    
+}
+.gamekwisha p{
+    /* border: 2px solid red; */
+    margin: 1px;
+}
+
+.muziki{
+    position: absolute;
+    top:120px;
+    left: 200px;
+    width: 200px;
+    height: 20px;
+    visibility: hidden;
+    
+}
+.SETTING{
+    position: absolute;
+    border-radius: 5px;
+    border: 3px solid red;
+    width: 40%;
+    left: 30%;
+    margin-top: 5%;
+    height:fit-content;
+    background-color: rgba(245, 245, 220, 0.658);
+    display: flex;
+    flex-direction: column;
+    /* overflow-x: auto; */
+    visibility: hidden;
+    
+}
+.sound{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(94, 165, 228);
+    height: 20px;
+}
+.sound :nth-child(1){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-content:left; 
+}
+
+.sound :nth-child(3){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-self: right;
+}
+
+.volume{
+    /* border: 2px solid rgb(12, 9, 9); */
+    background-color: rgb(94, 165, 228);
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: center;  
+    height: 50px;  
+    overflow-x: hidden;
+}
+.volume div{
+    border: 2px solid rgb(255, 94, 0);
+    height: 40px;
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+   
+
+}
+.volume  p{
+    margin: 0;
+    font-size: 10px;
+   
+    /* text-align: center; */
+}
+.volume  input{
+    margin-top: 5px;
+    /* border: 2px solid rgb(1, 12, 2); */
+    height: 30px;
+    width: 90%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.design{
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(15, 120, 212);
+    height: 20px;
+}
+.design :nth-child(1){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-content:left; 
+}
+
+.design :nth-child(3){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-self: right;
+}
+.design2{
+    /* border: 2px solid rgb(12, 9, 9);
+    background-color: rgb(212, 127, 15); */
+    background-color: rgb(15, 120, 212);
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;    
+}
+
+.design2 div{
+    /* border: 2px solid blue; */
+    height: 40px;
+    width: 60px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+
+}
+.design2 div p{
+    margin: 0;
+    font-size: 10px;
+    /* text-align: center; */
+}
+.colorpicker{
+    border: 2px solid rgb(6, 153, 19);
+    height: 20px;
+    width: 40px;
+    margin-left: 20%;
+    margin-right: 10%;
+
+}
+
+.chooselang{
+background-color: rgb(104, 73, 27);
+margin-top: 5px;
+height: 50px;
+}
+
+.language{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    /* border: 2px solid red; */
+   
+}
+.language :nth-child(1){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-content:left; 
+}
+
+.language :nth-child(3){
+    height: 1px;
+    width: 100%;
+    background-color: aqua;
+    justify-self: right;
+}
+.lang{
+    display: flex;
+    width: 100%;
+    margin-top: 10px;
+    height: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.setup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30%;
+    margin-top: 5px;
+    background-color: aqua;
+    height: 30px;
+   
+}
+.setup button{
+    background-color: blue;
+    border: none;
+    border-radius: 4px ;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+
+@media screen and (max-width:370px) {
+    .matokeo{
+        height:50px;       
+        }  
+     .points{
+           display: flex; 
+           flex-direction: column;
+           justify-content:baseline;
+            /* border: 2px solid red;  */
+            row-gap: 0.1px;
+            /* margin-top: 30px; */
+            height: 40px;
+            width: 20%;
+                   
+        }  
+    .points :nth-child(1){ 
+            position: absolute;
+            top: 0;          
+        }   
+    .points :nth-child(2){
+           position: absolute;
+            top: 4%;
+        } 
+    .langgamename{
+        text-align: center;
+
+    }
+    .speedtab{
+        display: flex; 
+        flex-direction: column;
+        justify-content:baseline;
+         /* border: 2px solid red;  */
+         row-gap: 0.1px;
+         /* margin-top: 30px; */
+         height: 40px;
+         width: 20%;
+
+     }  
+ .speedtab :nth-child(1){   
+         position: absolute;
+         top: 0;                   
+     }   
+ .speedtab :nth-child(2){
+        position: absolute;
+         top: 4%;
+     } 
+     .level{
+        /* border: 2px solid red; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 20%;
+    }
+    .level :nth-child(2){
+        position: absolute;
+         top: 4%;
+    }
+    .level :nth-child(1){ 
+        position: absolute;
+        top: 0;          
+    }
+    
+    .design2{
+        width: 100%;
+        height:50px; 
+        overflow-x: hidden; 
+        display:flex;
+        flex-direction: column;   
+    }
+    .design2 div {
+     width: 100%;
+        margin-top:10px;
+        background-color: rgb(100, 100, 225);
+        /* text-align: center; */
+    }
+    .design2 :nth-child(3) {
+        margin-bottom: 10px;
+         }
+    .colorpicker{
+        width: 100%;
+        
+    
+    }
+    .setup{
+            column-gap: 10%;  
+        }
+}

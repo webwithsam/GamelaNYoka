@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="g.css">
+    <title>snake game </title>
+</head>
+<body>
+
+
+    <div class="headtwo">
+
+         <div class="matokeo">
+            <div class="points">
+                <p class="langpoint">Points :</p>
+                <p class="page"></p>
+            </div>
+            <div class="level">
+         
+        <P class="langlevel">level:</P>
+        <P class="levelyako">1</P>
+       
+
+            </div>
+
+            <h1 class="langgamename"  style="font-size:19px; flex-shrink: 2;flex-grow: 0;">the Nyoka2</h1>
+            <div  class="speedtab">
+                <p class="langspeed">speed :</p>
+                <P class="speed"></P>
+            </div>
+
+           <img   class="setting" src="./src/setting.png" alt="" srcset="">
+              </div>
+
+         <div class="display">
+          <!-- foood -->
+        <div class="chakula"></div>
+
+        <!-- pause -->
+        <div class="simama"> 
+            <img src="./src/simamasign.png" alt="simama">
+            <p class="nenolachini">Bofya mishale Key kuendelea</p>
+        </div>
+
+        <!-- over -->
+        <div class="gamekwisha"> 
+            <P class="langmchezo">MCHEZO</P>
+           <img src="./src/snake bite.png" alt="mchezo kwisha">
+            <p class="langkwisha">KWISHA</p>
+            <div>
+        <button class="langanzaupya">ANZA UPYA </button>  
+        <button class="langondoa">ONDOA</button>
+              </div>
+
+        </div>
+
+        <!-- snake -->
+        <div class="snake">
+        <div class="nyoka"></div>
+        </div>
+
+        <!-- setting -->
+        <div class="SETTING">
+          
+        <div class="Gsound">
+       <div class="sound">
+           <div></div>
+        <P class="langsauti"  style="margin-left: 3px; margin-right: 3px;">Sauti</P>
+             <div></div>         
+       </div>
+       <div class="volume">
+        <div>
+            <p class="langpopsound">pop sound</p>
+            <input value="10" class="popsound"   onchange="sauti()"  type="range" min="0" max="10">
+         </div>
+
+         <div>
+            <p class="langsimamasound">simama sound</p>
+            <input value="10" class="simamasound"    onchange="sauti()"  type="range" min="0" max="10">
+         </div>
+
+         <div>
+            <p class="langoversound">mchezo kwisha sound</p>
+            <input value="10"  class="kwishasound" onchange="sauti()"  type="range" min="0" max="10">
+         </div>
+
+       </div>
+
+    </div>
+
+
+       <div class="Gdesign">
+       <div class="design">
+        <div></div>
+        <P class="langdesign" style="margin-left: 3px; margin-right: 3px;">Design</P>
+        <div></div>
+        </div>
+
+             <div class="design2">
+
+                <div>
+                    <p class="langplayground">play ground</p>
+                    <input value="#f5f0f0"  class="colorpicker playground" type="color" >
+                 </div>
+
+                 <div>
+                    <p class="langnyoka">nyoka</p>
+                    <input value="#000000" class="colorpicker nyokacolor" type="color" >
+                 </div>
+
+                 <div>
+                    <p class="langchakula">chakula</p>
+                    <input value="#000000"  class="colorpicker chakulacolor"  type="color">
+                 </div>
+
+             </div>
+        </div>      
+
+       <div class="chooselang" >
+        <div class="language">
+        <div></div>
+        <P class="langlugha" style="margin-left: 3px; margin-right: 3px;">Language</P>
+        <div></div>
+        </div>
+             <div class="lang">
+                <select class="select">
+                    <option value="swa">swahili</option>
+                    <option value="Eng">English</option>
+                </select>
+             </div>
+       </div>
+
+       <div class="setup">
+        <button class="langreset" onclick="reset()">reset</button>
+        <button class="savesetting langsave">save</button>
+       </div>
+
+        </div>
+      
+        <!--  -->
+        <div class="muziki">
+            <audio  class="full"  type="audio/mpeg" controls   src="./src/829521__madgravitystudio__gadarene.wav"></audio>
+            <audio  class="mchezokwisha"  type="audio/mpeg" controls   src="./src/mixkit-sad-game-over-trombone-471.wav"></audio>
+            <audio  class="nyokakula"  type="audio/mpeg" controls   src="./src/pop-402323.mp3"></audio>
+        </div>
+
+              </div>  
+          
+        
+    </div>
+    
+
+</body>
+<!-- <script  src="g.js"></script> -->
+<!-- <script  src="./scripts/g.js" ></script> -->
+
+ <script src="./scripts/g.js"></script>
+
+
+
+</html>
